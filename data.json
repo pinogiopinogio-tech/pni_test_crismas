@@ -1,0 +1,197 @@
+{
+  "group_1": {
+    "story": "Dawno, dawno temu, w małym i skromnym mieście Betlejem, wydarzyło się coś niezwykłego. Maryja i Józef musieli odbyć bardzo długą podróż. Kiedy dotarli na miejsce, nie znaleźli wolnego pokoju, więc musieli zatrzymać się w stajence wśród zwierząt. To właśnie tam, w ciepłym sianie, urodził się mały Jezus. Nad stajenką zaświeciła wyjątkowo jasna gwiazda, która wskazywała drogę wszystkim podróżnikom.",
+    "questions": [
+      {
+        "question": "Gdzie urodził się mały Jezus?",
+        "options": [
+          "W wielkim zamku",
+          "W skromnej stajence",
+          "W pięknym ogrodzie"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Co świeciło nad Betlejem i wskazywało drogę?",
+        "options": [
+          "Jasna gwiazda",
+          "Słońce",
+          "Księżyc"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Dlaczego Maryja i Józef nie spali w zwykłym pokoju?",
+        "options": [
+          "Bo woleli spać na dworze",
+          "Bo nie znaleźli wolnego miejsca",
+          "Bo zgubili klucze"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Kto towarzyszył małej Rodzinie w stajence?",
+        "options": [
+          "Królowie z pałacu",
+          "Zwierzęta",
+          "Krasnoludki"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "group_2": {
+    "story": "Wigilijny wieczór w Polsce to czas pełen magii i pięknych tradycji. Zanim cała rodzina zasiądzie do uroczystej kolacji, wszyscy wypatrują na niebie pierwszej gwiazdki, która symbolizuje Gwiazdę Betlejemską. Na stole pokrytym białym obrusem, pod którym ukryto odrobinę sianka na pamiątkę betlejemskiego żłóbka, czeka dwanaście tradycyjnych, postnych potraw. Są wśród nich między innymi barszcz czerwony z uszkami, karp, pierogi z kapustą i grzybami oraz kompot z suszu. Zostawia się również jedno puste nakrycie dla niespodziewanego gościa lub wędrowca. Przed rozpoczęciem posiłku wszyscy dzielą się opłatkiem i składają sobie życzenia. Po kolacji domownicy wspólnie śpiewają kolędy i rozpakowują prezenty ukryte pod choinką, a o północy wielu wiernych udaje się na uroczystą mszę zwaną Pasterką.",
+    "questions": [
+      {
+        "question": "Jaki znak na niebie rozpoczyna polską kolację wigilijną?",
+        "options": [
+          "Pełnia księżyca",
+          "Pojawienie się pierwszej gwiazdki",
+          "Zachód słońca"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Ile tradycyjnych potraw powinno znaleźć się na wigilijnym stole?",
+        "options": [
+          "Siedem",
+          "Dziesięć",
+          "Dwanaście"
+        ],
+        "correct": 2
+      },
+      {
+        "question": "Dla kogo przeznaczone jest dodatkowe, puste nakrycie przy stole?",
+        "options": [
+          "Dla Świętego Mikołaja",
+          "Dla niespodziewanego gościa lub wędrowca",
+          "Dla domowego zwierzaka"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Co tradycyjnie chowa się pod białym obrusem wigilijnym i co to symbolizuje?",
+        "options": [
+          "Sianko – na pamiątkę betlejemskiego żłóbka",
+          "Złote monety – na szczęście w nauce",
+          "Gałązki jemioły – na długie życie"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Jakie dania podaje się podczas tradycyjnej polskiej Wigilii?",
+        "options": [
+          "Mięsne, takie jak pieczeń i kotlety",
+          "Postne, na przykład barszcz z uszkami i karpia",
+          "Tylko słodkie desery"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Co robią domownicy tuż przed rozpoczęciem wigilijnej kolacji?",
+        "options": [
+          "Otwierają prezenty",
+          "Dzielą się opłatkiem i składają sobie życzenia",
+          "Wychodzą na spacer"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Jak nazywa się uroczysta msza święta odprawiana o północy w noc wigilijną?",
+        "options": [
+          "Roraty",
+          "Pasterka",
+          "Rezurekcja"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Jaki tradycyjny napój pojawia się na polskim stole wigilijnym według opowiadania?",
+        "options": [
+          "Kompot z suszu",
+          "Gorąca czekolada z piankami",
+          "Herbata z cytryną"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "group_3": {
+    "story": "Współczesne obchody Bożego Narodzenia w Europie to fascynująca mozaika tradycji chrześcijańskich oraz dawnych, przedchrześcijańskich zwyczajów zimowych związanych z przesileniem zimowym. Zwyczaj ubierania choinki przywędrował do Polski z Niemiec na przełomie XVIII i XIX wieku, wypierając rodzimą podłaźniczkę – czubek drzewka iglastego zawieszany pod sufitem, który ozdabiano jabłkami, orzechami i wycinankami z opłatka. Z kolei tradycja łamania się opłatkiem wywodzi się z wczesnochrześcijańskich eulogii, czyli chlebów ofiarnych, które błogosławiono podczas mszy i rozdawano osobom nieobecnym na znak duchowej jedności. Warto wiedzieć, że najstarsze polskie kolędy pochodzą jeszcze ze średniowiecza, a najsłynniejsza z nich – „Bóg się rodzi” – została napisana pod koniec XVIII wieku przez Franciszka Karpińskiego. Nawet popularny wizerunek Świętego Mikołaja przeszedł długą ewolucję: od historycznego biskupa z Miry w Azji Mniejszej, słynącego z potajemnego obdarowywania potrzebujących, aż po postać w czerwonym stroju ukształtowaną przez XIX-wieczną literaturę i współczesną popkulturę.",
+    "questions": [
+      {
+        "question": "Skąd przywędrował do Polski zwyczaj ubierania choinki?",
+        "options": [
+          "Z Włoch",
+          "Z Niemiec",
+          "Ze Skandynawii"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Czym była dawna polska 'podłaźniczka', którą zastąpiła choinka?",
+        "options": [
+          "Czubkiem drzewka iglastego zawieszanym pod sufitem",
+          "Specjalnym rodzajem piernika",
+          "Świąteczną pieśnią śpiewaną przez kolędników"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Od jakiego wczesnochrześcijańskiego zwyczaju wywodzi się dzielenie się opłatkiem?",
+        "options": [
+          "Od postu przedwielkanocnego",
+          "Od eulogii, czyli błogosławionych chlebów ofiarnych",
+          "Od rzymskich Saturnaliów"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Kim był historyczny pierwowzór postaci Świętego Mikołaja?",
+        "options": [
+          "Rzymskim cesarzem",
+          "Biskupem z Miry w Azji Mniejszej",
+          "Średniowiecznym kupcem z północy"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "W jakim okresie choinka zaczęła upowszechniać się na ziemiach polskich?",
+        "options": [
+          "W średniowieczu",
+          "Na przełomie XVIII i XIX wieku",
+          "Dopiero po II wojnie światowej"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Kto jest autorem słynnej polskiej kolędy „Bóg się rodzi”?",
+        "options": [
+          "Adam Mickiewicz",
+          "Franciszek Karpiński",
+          "Jan Kochanowski"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Z jakim zjawiskiem astronomicznym wiązały się dawne, przedchrześcijańskie zwyczaje zimowe?",
+        "options": [
+          "Z równonocą wiosenną",
+          "Z przesileniem zimowym",
+          "Z zaćmieniem Słońca"
+        ],
+        "correct": 1
+      },
+      {
+        "question": "Czym ozdabiano dawną polską podłaźniczkę?",
+        "options": [
+          "Szklanymi bombkami i lampkami elektrycznymi",
+          "Jabłkami, orzechami i wycinankami z opłatka",
+          "Tylko złotym łańcuchem"
+        ],
+        "correct": 1
+      }
+    ]
+  }
+}
