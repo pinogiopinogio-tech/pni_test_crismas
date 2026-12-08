@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boże Narodzenie - test Edukacyjny</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app">
+        <!-- Robot SVG Container -->
+        <div id="robot-container">
+            <svg id="robot-svg" viewBox="0 0 100 100" width="80" height="80">
+                <circle cx="50" cy="50" r="45" fill="#ecf0f1" stroke="#2c3e50" stroke-width="2"/>
+                <rect x="30" y="35" width="10" height="10" rx="2" fill="#3498db"/>
+                <rect x="60" y="35" width="10" height="10" rx="2" fill="#3498db"/>
+                <path d="M 40 70 Q 50 80 60 70" stroke="#2c3e50" stroke-width="3" fill="none" />
+                <circle cx="35" cy="40" r="3" fill="#2c3e50"/>
+                <circle cx="65" cy="40" r="3" fill="#2c3e50"/>
+            </svg>
+            <div id="robot-bubble">Cześć! Przygotuj się do quizu.</div>
+        </div>
+
+        <!-- 1. SETUP SCREEN -->
+        <section id="setup-screen" class="screen active">
+            <h1>Witaj w Quizie!</h1>
+            
+            <div class="form-container">
+                <!-- Class & Section Row -->
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>Klasa:</label>
+                        <select id="grade-select">
+                            <option value="1">1</option><option value="2">2</option>
+                            <option value="3">3</option><option value="4">4</option>
+                            <option value="5">5</option><option value="6">6</option>
+                            <option value="7">7</option><option value="8">8</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Sekcja:</label>
+                        <select id="section-select">
+                            <option value="A">A</option><option value="B">B</option>
+                            <option value="C">C</option><option value="D">D</option>
+                            <option value="E">E</option><option value="F">F</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Initials Row -->
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>Imię (litera):</label>
+                        <input type="text" id="first-letter" maxlength="1" placeholder="J">
+                    </div>
+                    <div class="input-group">
+                        <label>Nazwisko (litera):</label>
+                        <input type="text" id="last-letter" maxlength="1" placeholder="K">
+                    </div>
+                </div>
+
+                <!-- Emoji Selection -->
+                <div class="emoji-section">
+                    <label>Wybierz swoją emotkę:</label>
+                    <p class="warning-text">⚠️ Prosimy jeśli to możliwe, nie wybieraj tej samej emotki co inni uczniowie z Twojej klasy! Może to utrudnić ocenianie.</p>
+                    <div id="emoji-grid" class="emoji-grid">
+                        <!-- Emojis will be injected by JS -->
+                    </div>
+                </div>
+
+                <button id="btn-start" class="main-btn">Zacznijmy! 🚀</button>
+            </div>
+        </section>
+
+        <!-- 2. STORY SCREEN -->
+        <section id="story-screen" class="screen">
+            <h2>Posłuchaj opowieści...</h2>
+            <div id="story-content" class="text-box"></div>
+            <button id="btn-to-quiz" class="main-btn">Jestem gotowy na zadania! ✅</button>
+        </section>
+
+        <!-- 3. QUIZ SCREEN -->
+        <section id="quiz-screen" class="screen">
+            <div id="progress-bar"><div id="progress-fill"></div></div>
+            <h2 id="question-text">Pytanie?</h2>
+            <div id="options-container" class="options-grid"></div>
+        </section>
+
+        <!-- 4. RESULT SCREEN -->
+        <section id="result-screen" class="screen">
+            <h2>Koniec! 🎉</h2>
+            <p id="user-summary"></p>
+            <div id="final-score" class="score-display">0/0</div>
+            <button id="btn-restart" class="main-btn">Spróbuj jeszcze raz 🔄</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
